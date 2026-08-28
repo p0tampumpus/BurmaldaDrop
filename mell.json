@@ -1,0 +1,123 @@
+{
+  "clips": [
+    {
+      "id": "super_burmalda_aaaaaa",
+      "name": "Аааааа",
+      "file": "01_аааааа.MP4",
+      "rarity": "super_burmalda"
+    },
+    {
+      "id": "super_burmalda_bem_bem_bem",
+      "name": "Бэм Бэм Бэм",
+      "file": "01_бэм_бэм_бэм.MP4",
+      "rarity": "super_burmalda"
+    },
+    {
+      "id": "super_burmalda_kulturno_ne_poluchitsya",
+      "name": "Культурно не получится",
+      "file": "01_культурно_не_получится.MP4",
+      "rarity": "super_burmalda"
+    },
+
+    {
+      "id": "burmalda_vse_budet_horosho",
+      "name": "Всё будет хорошо",
+      "file": "02_все_будет_хорошо.mp4",
+      "rarity": "burmalda"
+    },
+    {
+      "id": "burmalda_sud_militsiya_pomogite",
+      "name": "Суд, милиция, помогите",
+      "file": "02_суд_милиция_помогите.MP4",
+      "rarity": "burmalda"
+    },
+    {
+      "id": "burmalda_ty_kak_mama_ptitsa",
+      "name": "Ты как мама птица",
+      "file": "02_ты_как_мама_птица.mp4",
+      "rarity": "burmalda"
+    },
+
+    {
+      "id": "mythical_dai_ego",
+      "name": "Дай его",
+      "file": "03_дай_его.MP4",
+      "rarity": "mythical"
+    },
+    {
+      "id": "mythical_net",
+      "name": "Нет",
+      "file": "03_нет.MP4",
+      "rarity": "mythical"
+    },
+    {
+      "id": "mythical_eto_iz_volk_strit",
+      "name": "Это из Волк Стрит",
+      "file": "03_это_из_волк_стрит.MP4",
+      "rarity": "mythical"
+    },
+    {
+      "id": "mythical_ya_pomylsya",
+      "name": "Я помылся",
+      "file": "03_я_помылся.mp4",
+      "rarity": "mythical"
+    },
+
+    {
+      "id": "prost_krut_est_i_tantsuet",
+      "name": "Ест и танцует",
+      "file": "04_ест_и_танцует.mp4",
+      "rarity": "prost_krut"
+    },
+    {
+      "id": "prost_krut_stop_a_gde_kolbaska",
+      "name": "Стоп, а где колбаска",
+      "file": "04_стоп_а_где_колбаска.MP4",
+      "rarity": "prost_krut"
+    },
+    {
+      "id": "prost_krut_tantsuyut_vse",
+      "name": "Танцуют все",
+      "file": "04_танцуют_все.MP4",
+      "rarity": "prost_krut"
+    },
+
+    {
+      "id": "rare_mm_ty_cho_suka",
+      "name": "Мм, ты чо, сука",
+      "file": "05_мм_ты_чо_сука.mp4",
+      "rarity": "rare"
+    },
+    {
+      "id": "rare_obidno_blyat",
+      "name": "Обидно, блять",
+      "file": "05_обидно_блять.MP4",
+      "rarity": "rare"
+    },
+
+    {
+      "id": "ordinary_blyaaaayt",
+      "name": "Бляяяяять",
+      "file": "06_бляяяяять.mp4",
+      "rarity": "ordinary"
+    },
+    {
+      "id": "ordinary_tantsuy_pantera",
+      "name": "Танцуй, пантера",
+      "file": "06_танцуй_пантера.mp4",
+      "rarity": "ordinary"
+    },
+    {
+      "id": "ordinary_ukulele",
+      "name": "Укулеле",
+      "file": "06_укулеле.mp4",
+      "rarity": "ordinary"
+    },
+    {
+      "id": "hammam_final",
+      "name": "Хаммам",
+      "file": "хаммам.mp4",
+      "rarity": "hammam"
+    }
+  ]
+}
